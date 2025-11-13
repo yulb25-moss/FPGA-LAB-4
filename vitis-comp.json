@@ -1,0 +1,13 @@
+{
+  "name": "matrix_multi",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "matrix_multi"
+  },
+  "useSysrootToolchain": false,
+  "template": "empty_hls_component"
+}
